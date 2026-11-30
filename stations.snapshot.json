@@ -1,12 +1,14 @@
 {
-  "generatedAt": "2026-11-23T15:22:36.053Z",
-  "osmTimestamp": "2026-11-23T14:46:58Z",
+  "generatedAt": "2026-11-30T15:42:54.127Z",
+  "osmTimestamp": "2026-11-30T15:28:20Z",
   "attribution": "© OpenStreetMap contributors",
   "licenseUrl": "https://www.openstreetmap.org/copyright",
   "stations": [
     {
       "id": "node/5077905459",
       "name": "136",
+      "brand": "Aral",
+      "brandWikidata": "Q565734",
       "latitude": 49.6220943,
       "longitude": 6.0488507,
       "fuelTypes": [],
@@ -250,6 +252,17 @@
         }
       ],
       "osmUrl": "https://www.openstreetmap.org/node/14335473868"
+    },
+    {
+      "id": "node/14413870156",
+      "name": "Aral",
+      "brand": "Aral",
+      "brandWikidata": "Q565734",
+      "latitude": 49.6175927,
+      "longitude": 6.1113497,
+      "fuelTypes": [],
+      "services": [],
+      "osmUrl": "https://www.openstreetmap.org/node/14413870156"
     },
     {
       "id": "node/1495287079",
@@ -829,15 +842,6 @@
       "osmUrl": "https://www.openstreetmap.org/way/134421205"
     },
     {
-      "id": "way/161912527",
-      "name": "Aral",
-      "latitude": 49.6175973,
-      "longitude": 6.111315,
-      "fuelTypes": [],
-      "services": [],
-      "osmUrl": "https://www.openstreetmap.org/way/161912527"
-    },
-    {
       "id": "way/187646012",
       "name": "Aral",
       "brand": "Aral",
@@ -1065,6 +1069,8 @@
     {
       "id": "node/12258730867",
       "name": "ARAL",
+      "brand": "Aral",
+      "brandWikidata": "Q565734",
       "latitude": 49.507253,
       "longitude": 5.9895283,
       "fuelTypes": [],
@@ -2204,6 +2210,11 @@
           "source": "nearby"
         },
         {
+          "id": "food",
+          "label": "Food",
+          "source": "nearby"
+        },
+        {
           "id": "carWash",
           "label": "Car wash",
           "source": "nearby"
@@ -2749,7 +2760,7 @@
       "id": "node/1350561542",
       "name": "Q8",
       "brand": "Q8",
-      "brandWikidata": "Q1634762",
+      "brandWikidata": "Q4119207",
       "latitude": 49.5045476,
       "longitude": 6.2681667,
       "fuelTypes": [],
@@ -2884,7 +2895,7 @@
       "id": "node/14335473857",
       "name": "Q8",
       "brand": "Q8",
-      "brandWikidata": "Q1634762",
+      "brandWikidata": "Q4119207",
       "latitude": 49.9325082,
       "longitude": 6.219289,
       "fuelTypes": [
@@ -2907,6 +2918,17 @@
       "osmUrl": "https://www.openstreetmap.org/node/14335473857"
     },
     {
+      "id": "node/14413870157",
+      "name": "Q8",
+      "brand": "Q8",
+      "brandWikidata": "Q4119207",
+      "latitude": 49.6180437,
+      "longitude": 6.0885686,
+      "fuelTypes": [],
+      "services": [],
+      "osmUrl": "https://www.openstreetmap.org/node/14413870157"
+    },
+    {
       "id": "node/1480020970",
       "name": "Q8",
       "brand": "Q8",
@@ -2922,7 +2944,7 @@
       "id": "node/1489508614",
       "name": "Q8",
       "brand": "Q8",
-      "brandWikidata": "Q1634762",
+      "brandWikidata": "Q4119207",
       "latitude": 49.6363509,
       "longitude": 5.9711743,
       "openingHours": "24/7",
@@ -2934,7 +2956,7 @@
       "id": "node/1614868734",
       "name": "Q8",
       "brand": "Q8",
-      "brandWikidata": "Q1634762",
+      "brandWikidata": "Q4119207",
       "latitude": 49.8542046,
       "longitude": 6.1334858,
       "address": "36 Route d'Ettelbruck, 9160 Ingeldorf",
@@ -3213,7 +3235,7 @@
       "id": "way/117589658",
       "name": "Q8",
       "brand": "Q8",
-      "brandWikidata": "Q1634762",
+      "brandWikidata": "Q4119207",
       "latitude": 49.6371149,
       "longitude": 5.9718414,
       "openingHours": "24/7",
@@ -3265,21 +3287,10 @@
       "osmUrl": "https://www.openstreetmap.org/way/162457457"
     },
     {
-      "id": "way/196797963",
-      "name": "Q8",
-      "brand": "Q8",
-      "brandWikidata": "Q1634762",
-      "latitude": 49.6180437,
-      "longitude": 6.0885687,
-      "fuelTypes": [],
-      "services": [],
-      "osmUrl": "https://www.openstreetmap.org/way/196797963"
-    },
-    {
       "id": "way/208158954",
       "name": "Q8",
       "brand": "Q8",
-      "brandWikidata": "Q1634762",
+      "brandWikidata": "Q4119207",
       "latitude": 49.5926064,
       "longitude": 6.1166103,
       "address": "260 Route d'Esch, 1471 Luxembourg",
@@ -3524,6 +3535,7 @@
       "id": "way/172855766",
       "name": "Q8 Shop'n Go",
       "brand": "Q8",
+      "brandWikidata": "Q4119207",
       "latitude": 49.6590501,
       "longitude": 5.9070969,
       "address": "46 Route d'Arlon, 8410 Steinfort",
@@ -4004,6 +4016,7 @@
       "id": "way/172855782",
       "name": "Shell",
       "brand": "Shell",
+      "brandWikidata": "Q110716465",
       "latitude": 49.6589694,
       "longitude": 5.9047827,
       "address": "58 Route d'Arlon, 8410 Steinfort",
@@ -4506,7 +4519,7 @@
     {
       "id": "node/1566898684",
       "name": "Total",
-      "brand": "Total",
+      "brand": "TotalEnergies",
       "brandWikidata": "Q154037",
       "latitude": 49.8505832,
       "longitude": 6.1257714,
@@ -4640,7 +4653,7 @@
     {
       "id": "node/863204087",
       "name": "Total",
-      "brand": "Total",
+      "brand": "TotalEnergies",
       "brandWikidata": "Q154037",
       "latitude": 49.8094971,
       "longitude": 6.4353465,
@@ -4667,7 +4680,7 @@
     {
       "id": "node/8771576282",
       "name": "Total",
-      "brand": "Total",
+      "brand": "TotalEnergies",
       "brandWikidata": "Q154037",
       "latitude": 49.5153425,
       "longitude": 6.0040069,
@@ -5051,7 +5064,7 @@
     {
       "id": "way/196797955",
       "name": "Total Strassen",
-      "brand": "Total",
+      "brand": "TotalEnergies",
       "brandWikidata": "Q154037",
       "latitude": 49.6171521,
       "longitude": 6.0954096,
