@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T15:42:54.127Z",
-  "osmTimestamp": "2026-11-30T15:28:20Z",
+  "generatedAt": "2026-12-07T16:55:22.326Z",
+  "osmTimestamp": "2026-12-07T16:51:45Z",
   "attribution": "© OpenStreetMap contributors",
   "licenseUrl": "https://www.openstreetmap.org/copyright",
   "stations": [
@@ -1281,6 +1281,8 @@
     {
       "id": "way/549586730",
       "name": "Bombicht Shell",
+      "brand": "Shell",
+      "brandWikidata": "Q110716465",
       "country": "LU",
       "latitude": 49.6439925,
       "longitude": 6.265553,
@@ -1293,6 +1295,7 @@
       "id": "node/1572937954",
       "name": "BP",
       "brand": "BP",
+      "brandWikidata": "Q152057",
       "country": "LU",
       "latitude": 49.8379922,
       "longitude": 5.8388965,
@@ -2141,13 +2144,14 @@
       "osmUrl": "https://www.openstreetmap.org/way/388116314"
     },
     {
-      "id": "node/1072256134",
+      "id": "node/14443892314",
       "name": "Esso EG 1",
-      "brand": "Texaco",
+      "brand": "Esso",
+      "brandWikidata": "Q867662",
       "country": "LU",
-      "latitude": 49.5492506,
-      "longitude": 5.8332446,
-      "address": "158A Route de Longwy, 8431 Rodange",
+      "latitude": 49.5492886,
+      "longitude": 5.833162,
+      "address": "158A Route de Longwy, 4831 Rodange",
       "fuelTypes": [],
       "services": [
         {
@@ -2156,7 +2160,7 @@
           "source": "nearby"
         }
       ],
-      "osmUrl": "https://www.openstreetmap.org/node/1072256134"
+      "osmUrl": "https://www.openstreetmap.org/node/14443892314"
     },
     {
       "id": "node/14364606439",
@@ -2333,6 +2337,7 @@
       "id": "node/1290081904",
       "name": "Gulf",
       "brand": "Gulf",
+      "brandWikidata": "Q5617505",
       "country": "LU",
       "latitude": 49.7084771,
       "longitude": 6.488741,
@@ -3064,7 +3069,7 @@
       "id": "node/1480020970",
       "name": "Q8",
       "brand": "Q8",
-      "brandWikidata": "Q1634762",
+      "brandWikidata": "Q4119207",
       "country": "LU",
       "latitude": 49.4660674,
       "longitude": 6.0362419,
@@ -4496,6 +4501,8 @@
     {
       "id": "node/13089118311",
       "name": "Station-service Aral",
+      "brand": "E.Leclerc",
+      "brandWikidata": "Q1273376",
       "country": "LU",
       "latitude": 49.5500361,
       "longitude": 5.8396447,
@@ -4695,7 +4702,7 @@
     {
       "id": "node/1480022294",
       "name": "Total",
-      "brand": "Total",
+      "brand": "TotalEnergies",
       "brandWikidata": "Q154037",
       "country": "LU",
       "latitude": 49.4583982,
@@ -4712,7 +4719,7 @@
     {
       "id": "node/1480064027",
       "name": "Total",
-      "brand": "Total",
+      "brand": "TotalEnergies",
       "brandWikidata": "Q154037",
       "country": "LU",
       "latitude": 49.4521065,
@@ -4756,7 +4763,7 @@
     {
       "id": "node/203144678",
       "name": "Total",
-      "brand": "Total",
+      "brand": "TotalEnergies",
       "brandWikidata": "Q154037",
       "country": "LU",
       "latitude": 49.5311578,
@@ -4831,7 +4838,7 @@
     {
       "id": "node/3664036638",
       "name": "Total",
-      "brand": "Total",
+      "brand": "TotalEnergies",
       "brandWikidata": "Q154037",
       "country": "LU",
       "latitude": 50.0511428,
@@ -5280,7 +5287,7 @@
     {
       "id": "way/1012421927",
       "name": "Total Rodange",
-      "brand": "Total",
+      "brand": "TotalEnergies",
       "brandWikidata": "Q154037",
       "country": "LU",
       "latitude": 49.5444805,
@@ -8515,17 +8522,6 @@
       "fuelTypes": [],
       "services": [],
       "osmUrl": "https://www.openstreetmap.org/node/2693312879"
-    },
-    {
-      "id": "node/2106457899",
-      "name": "Cox",
-      "country": "BE",
-      "latitude": 50.9564736,
-      "longitude": 5.3506041,
-      "address": "464 Kempische Steenweg",
-      "fuelTypes": [],
-      "services": [],
-      "osmUrl": "https://www.openstreetmap.org/node/2106457899"
     },
     {
       "id": "node/2044849004",
@@ -13158,13 +13154,13 @@
       ],
       "services": [
         {
-          "id": "food",
-          "label": "Food",
-          "source": "nearby"
-        },
-        {
           "id": "shop",
           "label": "Shop",
+          "source": "station"
+        },
+        {
+          "id": "food",
+          "label": "Food",
           "source": "nearby"
         },
         {
@@ -14939,24 +14935,6 @@
       ],
       "website": "https://www.maes-oil.be/nl/tankstation/torhout-esso/",
       "osmUrl": "https://www.openstreetmap.org/node/6814823016"
-    },
-    {
-      "id": "node/6822228007",
-      "name": "Esso",
-      "brand": "Esso",
-      "brandWikidata": "Q867662",
-      "country": "BE",
-      "latitude": 51.3474792,
-      "longitude": 4.8008076,
-      "address": "99 Merksplassesteenweg, 2310 Rijkevorsel",
-      "fuelTypes": [
-        "Super 95",
-        "Super 98",
-        "Diesel"
-      ],
-      "services": [],
-      "website": "https://www.maes-oil.be/nl/tankstation/rijkevorsel-esso/",
-      "osmUrl": "https://www.openstreetmap.org/node/6822228007"
     },
     {
       "id": "node/6831376432",
@@ -18010,25 +17988,6 @@
       "osmUrl": "https://www.openstreetmap.org/node/5688434540"
     },
     {
-      "id": "node/582604392",
-      "name": "Esso Express",
-      "brand": "Esso Express",
-      "brandWikidata": "Q2350336",
-      "country": "BE",
-      "latitude": 51.4548941,
-      "longitude": 4.4744114,
-      "address": "62 Spijker, 2910 Essen",
-      "fuelTypes": [
-        "Super 95",
-        "Super 95 E10",
-        "Super 98",
-        "Diesel"
-      ],
-      "services": [],
-      "website": "https://www.maes-oil.be/nl/tankstation/essen-esso-express/",
-      "osmUrl": "https://www.openstreetmap.org/node/582604392"
-    },
-    {
       "id": "node/5867302296",
       "name": "Esso Express",
       "brand": "Esso Express",
@@ -18178,6 +18137,30 @@
       "osmUrl": "https://www.openstreetmap.org/node/6726485581"
     },
     {
+      "id": "node/676830476",
+      "name": "Esso Express",
+      "brand": "Esso Express",
+      "brandWikidata": "Q2350336",
+      "country": "BE",
+      "latitude": 51.313443,
+      "longitude": 4.9487057,
+      "address": "170 Graatakker, 2300 Turnhout",
+      "fuelTypes": [
+        "Super 95",
+        "Super 98",
+        "Diesel"
+      ],
+      "services": [
+        {
+          "id": "evCharging",
+          "label": "EV charging",
+          "source": "nearby"
+        }
+      ],
+      "website": "https://www.esso.be/nl-be/find-station/esso-turnhout-essoturnhoutgraatakker-100361198",
+      "osmUrl": "https://www.openstreetmap.org/node/676830476"
+    },
+    {
       "id": "node/6793462029",
       "name": "Esso Express",
       "brand": "Esso Express",
@@ -18224,48 +18207,6 @@
       "services": [],
       "website": "https://www.maes-oil.be/nl/tankstation/vremde-esso-express/",
       "osmUrl": "https://www.openstreetmap.org/node/6809954534"
-    },
-    {
-      "id": "node/6822194353",
-      "name": "Esso Express",
-      "brand": "Esso Express",
-      "brandWikidata": "Q2350336",
-      "country": "BE",
-      "latitude": 51.3294558,
-      "longitude": 4.7737168,
-      "address": "179 Stevennekens",
-      "fuelTypes": [
-        "Super 95",
-        "Super 98",
-        "Diesel"
-      ],
-      "services": [
-        {
-          "id": "food",
-          "label": "Food",
-          "source": "nearby"
-        }
-      ],
-      "website": "https://www.maes-oil.be/nl/tankstation/rijkevorsel-esso-express-2/",
-      "osmUrl": "https://www.openstreetmap.org/node/6822194353"
-    },
-    {
-      "id": "node/6825693121",
-      "name": "Esso Express",
-      "brand": "Esso Express",
-      "brandWikidata": "Q2350336",
-      "country": "BE",
-      "latitude": 51.3125977,
-      "longitude": 4.9231205,
-      "address": "192 Steenweg op Gierle",
-      "fuelTypes": [
-        "Super 95",
-        "Diesel",
-        "CNG"
-      ],
-      "services": [],
-      "website": "https://www.maes-oil.be/nl/tankstation/turnhout-esso-express/",
-      "osmUrl": "https://www.openstreetmap.org/node/6825693121"
     },
     {
       "id": "node/6837291940",
@@ -18942,7 +18883,7 @@
         "Diesel"
       ],
       "services": [],
-      "website": "https://www.maes-oil.be/nl/tankstation/rijkevorsel-esso-express/",
+      "website": "https://www.maesmobility.be/nl/tankstation/rijkevorsel-esso-express/",
       "osmUrl": "https://www.openstreetmap.org/way/377061779"
     },
     {
@@ -20008,22 +19949,6 @@
       "osmUrl": "https://www.openstreetmap.org/node/12118143277"
     },
     {
-      "id": "node/12176276391",
-      "name": "Fuel station",
-      "country": "BE",
-      "latitude": 51.3295346,
-      "longitude": 4.773718,
-      "fuelTypes": [],
-      "services": [
-        {
-          "id": "food",
-          "label": "Food",
-          "source": "nearby"
-        }
-      ],
-      "osmUrl": "https://www.openstreetmap.org/node/12176276391"
-    },
-    {
       "id": "node/1246160981",
       "name": "Fuel station",
       "country": "BE",
@@ -20468,16 +20393,6 @@
       "fuelTypes": [],
       "services": [],
       "osmUrl": "https://www.openstreetmap.org/node/3936062721"
-    },
-    {
-      "id": "node/4022623566",
-      "name": "Fuel station",
-      "country": "BE",
-      "latitude": 51.0816113,
-      "longitude": 3.5349533,
-      "fuelTypes": [],
-      "services": [],
-      "osmUrl": "https://www.openstreetmap.org/node/4022623566"
     },
     {
       "id": "node/4184071063",
@@ -21893,7 +21808,8 @@
     {
       "id": "way/399445234",
       "name": "Gabriels",
-      "brand": "Gabriels",
+      "brand": "Gabriëls",
+      "brandWikidata": "Q127602028",
       "country": "BE",
       "latitude": 51.4582887,
       "longitude": 4.4742851,
@@ -25293,6 +25209,24 @@
       "osmUrl": "https://www.openstreetmap.org/node/2086241247"
     },
     {
+      "id": "node/2106457899",
+      "name": "Gulf",
+      "brand": "Gulf",
+      "brandWikidata": "Q5617505",
+      "country": "BE",
+      "latitude": 50.9564736,
+      "longitude": 5.3506041,
+      "address": "464 Kempische Steenweg",
+      "openingHours": "24/7",
+      "fuelTypes": [
+        "Super 95",
+        "Super 98",
+        "Diesel"
+      ],
+      "services": [],
+      "osmUrl": "https://www.openstreetmap.org/node/2106457899"
+    },
+    {
       "id": "node/2354952262",
       "name": "Gulf",
       "brand": "Gulf",
@@ -25417,6 +25351,18 @@
       "services": [],
       "website": "https://www.gulf.be/NL/tankstations.php#oostvlaanderen",
       "osmUrl": "https://www.openstreetmap.org/node/3978561524"
+    },
+    {
+      "id": "node/4022623566",
+      "name": "Gulf",
+      "country": "BE",
+      "latitude": 51.0816113,
+      "longitude": 3.5349533,
+      "address": "9850",
+      "openingHours": "24/7",
+      "fuelTypes": [],
+      "services": [],
+      "osmUrl": "https://www.openstreetmap.org/node/4022623566"
     },
     {
       "id": "node/4272168068",
@@ -25640,7 +25586,7 @@
       "id": "node/6825562821",
       "name": "Gulf",
       "brand": "Gulf",
-      "brandWikidata": "Q1296860",
+      "brandWikidata": "Q5617505",
       "country": "BE",
       "latitude": 51.3194205,
       "longitude": 4.9207011,
@@ -26782,8 +26728,8 @@
       "brand": "Q8",
       "brandWikidata": "Q1634762",
       "country": "BE",
-      "latitude": 50.8677085,
-      "longitude": 3.4435802,
+      "latitude": 50.8684093,
+      "longitude": 3.4439182,
       "address": "16 Anzegemseweg, 8790 Waregem",
       "fuelTypes": [
         "Diesel"
@@ -32043,6 +31989,29 @@
       "osmUrl": "https://www.openstreetmap.org/node/6817181433"
     },
     {
+      "id": "node/6822194353",
+      "name": "Maes",
+      "brand": "Maes",
+      "country": "BE",
+      "latitude": 51.3294558,
+      "longitude": 4.7737168,
+      "address": "179 Stevennekens",
+      "fuelTypes": [
+        "Super 95",
+        "Super 98",
+        "Diesel"
+      ],
+      "services": [
+        {
+          "id": "food",
+          "label": "Food",
+          "source": "nearby"
+        }
+      ],
+      "website": "https://www.maesmobility.be/nl/tankstation/rijkevorsel-maes",
+      "osmUrl": "https://www.openstreetmap.org/node/6822194353"
+    },
+    {
       "id": "node/6822599148",
       "name": "Maes",
       "brand": "Maes",
@@ -32058,6 +32027,23 @@
       "services": [],
       "website": "https://www.maes-oil.be/nl/tankstation/wortel-maes/",
       "osmUrl": "https://www.openstreetmap.org/node/6822599148"
+    },
+    {
+      "id": "node/6825693121",
+      "name": "Maes",
+      "brand": "Maes",
+      "country": "BE",
+      "latitude": 51.3125977,
+      "longitude": 4.9231205,
+      "address": "192 Steenweg op Gierle",
+      "fuelTypes": [
+        "Super 95",
+        "Diesel",
+        "CNG"
+      ],
+      "services": [],
+      "website": "https://www.maesmobility.be/nl/tankstation/turnhout-maes/",
+      "osmUrl": "https://www.openstreetmap.org/node/6825693121"
     },
     {
       "id": "node/6840452992",
@@ -33789,6 +33775,11 @@
       ],
       "services": [
         {
+          "id": "shop",
+          "label": "Shop",
+          "source": "station"
+        },
+        {
           "id": "air",
           "label": "Air pump",
           "source": "station"
@@ -35318,7 +35309,13 @@
       "latitude": 51.0778198,
       "longitude": 3.5351159,
       "fuelTypes": [],
-      "services": [],
+      "services": [
+        {
+          "id": "carWash",
+          "label": "Car wash",
+          "source": "nearby"
+        }
+      ],
       "osmUrl": "https://www.openstreetmap.org/node/6592767894"
     },
     {
@@ -37001,16 +36998,23 @@
       "id": "node/1870446738",
       "name": "Q8",
       "brand": "Q8",
+      "brandWikidata": "Q4119207",
       "country": "BE",
-      "latitude": 50.6826288,
-      "longitude": 5.249023,
+      "latitude": 50.6828367,
+      "longitude": 5.2489515,
       "fuelTypes": [
         "Super 95",
         "Super 98",
         "Diesel",
         "LPG"
       ],
-      "services": [],
+      "services": [
+        {
+          "id": "shop",
+          "label": "Shop",
+          "source": "station"
+        }
+      ],
       "osmUrl": "https://www.openstreetmap.org/node/1870446738"
     },
     {
@@ -37243,6 +37247,11 @@
       "address": "108 Chaussee Verte, 4470 Saint-Georges-sur-Meuse",
       "fuelTypes": [],
       "services": [
+        {
+          "id": "shop",
+          "label": "Shop",
+          "source": "nearby"
+        },
         {
           "id": "food",
           "label": "Food",
@@ -41402,6 +41411,11 @@
       ],
       "services": [
         {
+          "id": "shop",
+          "label": "Shop",
+          "source": "station"
+        },
+        {
           "id": "air",
           "label": "Air pump",
           "source": "station"
@@ -42906,8 +42920,7 @@
       "fuelTypes": [
         "Super 95",
         "Super 98",
-        "Diesel",
-        "CNG"
+        "Diesel"
       ],
       "services": [
         {
@@ -45896,19 +45909,6 @@
       "osmUrl": "https://www.openstreetmap.org/node/1752635931"
     },
     {
-      "id": "node/1757187612",
-      "name": "Shell",
-      "brand": "Shell",
-      "brandWikidata": "Q154950",
-      "country": "BE",
-      "latitude": 50.4905618,
-      "longitude": 5.8484661,
-      "address": "159 Avenue Reine Astrid, 4900 Spa",
-      "fuelTypes": [],
-      "services": [],
-      "osmUrl": "https://www.openstreetmap.org/node/1757187612"
-    },
-    {
       "id": "node/1757200840",
       "name": "Shell",
       "brand": "Shell",
@@ -48263,6 +48263,7 @@
       "country": "BE",
       "latitude": 51.0437609,
       "longitude": 4.4258788,
+      "openingHours": "Mo-Su,PH 00:00+",
       "fuelTypes": [],
       "services": [
         {
@@ -49066,6 +49067,31 @@
       "osmUrl": "https://www.openstreetmap.org/node/5825400702"
     },
     {
+      "id": "node/582604392",
+      "name": "Shell Express",
+      "brand": "Shell Express",
+      "brandWikidata": "Q2289188",
+      "country": "BE",
+      "latitude": 51.4548941,
+      "longitude": 4.4744114,
+      "address": "62 Spijker, 2910 Essen",
+      "fuelTypes": [
+        "Super 95",
+        "Super 98",
+        "Diesel",
+        "EV charging"
+      ],
+      "services": [
+        {
+          "id": "evCharging",
+          "label": "EV charging",
+          "source": "station"
+        }
+      ],
+      "website": "https://www.maesmobility.be/nl/tankstation/essen-shell",
+      "osmUrl": "https://www.openstreetmap.org/node/582604392"
+    },
+    {
       "id": "node/6650876262",
       "name": "Shell Express",
       "brand": "Shell Express",
@@ -49262,6 +49288,24 @@
       "services": [],
       "website": "https://www.maes-oil.be/nl/tankstation/eernegem-shell/",
       "osmUrl": "https://www.openstreetmap.org/node/6817056541"
+    },
+    {
+      "id": "node/6822228007",
+      "name": "Shell Express",
+      "brand": "Shell Express",
+      "brandWikidata": "Q2289188",
+      "country": "BE",
+      "latitude": 51.3474792,
+      "longitude": 4.8008076,
+      "address": "99 Merksplassesteenweg, 2310 Rijkevorsel",
+      "fuelTypes": [
+        "Super 95",
+        "Super 98",
+        "Diesel"
+      ],
+      "services": [],
+      "website": "https://www.maesmobility.be/nl/tankstation/shell-rijkevorsel",
+      "osmUrl": "https://www.openstreetmap.org/node/6822228007"
     },
     {
       "id": "node/6822828563",
@@ -50715,7 +50759,6 @@
     {
       "id": "node/3892265474",
       "name": "Smeekens bvba",
-      "brand": "Shell",
       "country": "BE",
       "latitude": 51.4685198,
       "longitude": 4.5004752,
@@ -50723,7 +50766,6 @@
       "openingHours": "24/7",
       "fuelTypes": [
         "Super 95",
-        "Super 95 E10",
         "Super 98",
         "Diesel"
       ],
@@ -51600,7 +51642,11 @@
       "country": "BE",
       "latitude": 51.3132522,
       "longitude": 4.9911959,
-      "fuelTypes": [],
+      "fuelTypes": [
+        "Super 95",
+        "Super 98",
+        "Diesel"
+      ],
       "services": [],
       "website": "https://www.tankstationkoen.be/",
       "osmUrl": "https://www.openstreetmap.org/node/4835223403"
@@ -52627,30 +52673,6 @@
       "services": [],
       "website": "https://www.umans-brandstoffen.be/tankstations/bosstraat/",
       "osmUrl": "https://www.openstreetmap.org/node/6753126914"
-    },
-    {
-      "id": "node/676830476",
-      "name": "Texaco",
-      "brand": "Texaco",
-      "brandWikidata": "Q775060",
-      "country": "BE",
-      "latitude": 51.313443,
-      "longitude": 4.9487057,
-      "address": "170 Graatakker, 2300 Turnhout",
-      "fuelTypes": [
-        "Super 95",
-        "Super 98",
-        "Diesel"
-      ],
-      "services": [
-        {
-          "id": "evCharging",
-          "label": "EV charging",
-          "source": "nearby"
-        }
-      ],
-      "website": "https://www.texaco.be/nl-be/tankstations/detail/dscj7qpfo10rz8wu8kmt0wjzf",
-      "osmUrl": "https://www.openstreetmap.org/node/676830476"
     },
     {
       "id": "node/6843804509",
@@ -54415,7 +54437,13 @@
       "longitude": 5.4145431,
       "address": "73 Quai du Halage, 4480 Engis",
       "fuelTypes": [],
-      "services": [],
+      "services": [
+        {
+          "id": "shop",
+          "label": "Shop",
+          "source": "station"
+        }
+      ],
       "osmUrl": "https://www.openstreetmap.org/node/11144578433"
     },
     {
@@ -56053,6 +56081,24 @@
       "osmUrl": "https://www.openstreetmap.org/node/319207971"
     },
     {
+      "id": "node/14457057664",
+      "name": "Total energy",
+      "brand": "TotalEnergies",
+      "brandWikidata": "Q154037",
+      "country": "BE",
+      "latitude": 50.4303956,
+      "longitude": 5.5337564,
+      "fuelTypes": [],
+      "services": [
+        {
+          "id": "shop",
+          "label": "Shop",
+          "source": "station"
+        }
+      ],
+      "osmUrl": "https://www.openstreetmap.org/node/14457057664"
+    },
+    {
       "id": "node/1230556840",
       "name": "Total Express",
       "brand": "TotalEnergies",
@@ -57659,36 +57705,6 @@
       "fuelTypes": [],
       "services": [],
       "osmUrl": "https://www.openstreetmap.org/node/1757166235"
-    },
-    {
-      "id": "node/1757188009",
-      "name": "TotalEnergies",
-      "brand": "TotalEnergies",
-      "brandWikidata": "Q154037",
-      "country": "BE",
-      "latitude": 50.4898935,
-      "longitude": 5.8441891,
-      "address": "Avenue Reine Astrid",
-      "openingHours": "24/7",
-      "fuelTypes": [
-        "Super 95",
-        "Super 98",
-        "Diesel"
-      ],
-      "services": [
-        {
-          "id": "evCharging",
-          "label": "EV charging",
-          "source": "nearby"
-        },
-        {
-          "id": "carWash",
-          "label": "Car wash",
-          "source": "nearby"
-        }
-      ],
-      "website": "https://store.totalenergies.be/fr_BE/NB004242",
-      "osmUrl": "https://www.openstreetmap.org/node/1757188009"
     },
     {
       "id": "node/1757200224",
@@ -61055,8 +61071,8 @@
       "brand": "TotalEnergies",
       "brandWikidata": "Q154037",
       "country": "BE",
-      "latitude": 51.0471898,
-      "longitude": 4.3794106,
+      "latitude": 51.0475919,
+      "longitude": 4.376456,
       "fuelTypes": [],
       "services": [
         {
@@ -61486,7 +61502,13 @@
       "latitude": 50.6002467,
       "longitude": 5.4475086,
       "fuelTypes": [],
-      "services": [],
+      "services": [
+        {
+          "id": "food",
+          "label": "Food",
+          "source": "nearby"
+        }
+      ],
       "osmUrl": "https://www.openstreetmap.org/way/1037286649"
     },
     {
@@ -62848,6 +62870,47 @@
       ],
       "website": "https://store.totalenergies.be/nl_BE/NB002491",
       "osmUrl": "https://www.openstreetmap.org/way/385928996"
+    },
+    {
+      "id": "way/391219685",
+      "name": "TotalEnergies",
+      "brand": "TotalEnergies",
+      "brandWikidata": "Q154037",
+      "country": "BE",
+      "latitude": 50.4898936,
+      "longitude": 5.8441889,
+      "address": "Avenue Reine Astrid, 4900 Spa",
+      "openingHours": "Mo-Fr 06:30-19:00; Sa 07:30-17:00; Su 08:00-16:00",
+      "fuelTypes": [
+        "Super 95",
+        "Super 98",
+        "Diesel"
+      ],
+      "services": [
+        {
+          "id": "carWash",
+          "label": "Car wash",
+          "source": "station"
+        },
+        {
+          "id": "shop",
+          "label": "Shop",
+          "source": "station"
+        },
+        {
+          "id": "air",
+          "label": "Air pump",
+          "source": "station"
+        },
+        {
+          "id": "evCharging",
+          "label": "EV charging",
+          "source": "nearby"
+        }
+      ],
+      "phone": "+32 87 77 44 88",
+      "website": "https://www.circlek.be/fr/station/spa",
+      "osmUrl": "https://www.openstreetmap.org/way/391219685"
     },
     {
       "id": "way/406721211",
@@ -65464,8 +65527,8 @@
       "name": "Van Raak",
       "brand": "Van Raak",
       "country": "BE",
-      "latitude": 51.3532363,
-      "longitude": 4.7600752,
+      "latitude": 51.3532309,
+      "longitude": 4.760084,
       "address": "46 Hoogstraatsesteenweg, 2310 Rijkevorsel",
       "fuelTypes": [
         "Super 95",

@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T15:42:54.127Z",
-  "osmTimestamp": "2026-11-30T15:28:20Z",
+  "generatedAt": "2026-12-07T16:55:22.326Z",
+  "osmTimestamp": "2026-12-07T16:51:45Z",
   "attribution": "© OpenStreetMap contributors",
   "licenseUrl": "https://www.openstreetmap.org/copyright",
   "stations": [
@@ -1229,6 +1229,8 @@
     {
       "id": "way/549586730",
       "name": "Bombicht Shell",
+      "brand": "Shell",
+      "brandWikidata": "Q110716465",
       "latitude": 49.6439925,
       "longitude": 6.265553,
       "address": "57 Rue Gabriel Lippmann, 6947 Niederanven",
@@ -1240,6 +1242,7 @@
       "id": "node/1572937954",
       "name": "BP",
       "brand": "BP",
+      "brandWikidata": "Q152057",
       "latitude": 49.8379922,
       "longitude": 5.8388965,
       "fuelTypes": [],
@@ -2054,12 +2057,13 @@
       "osmUrl": "https://www.openstreetmap.org/way/388116314"
     },
     {
-      "id": "node/1072256134",
+      "id": "node/14443892314",
       "name": "Esso EG 1",
-      "brand": "Texaco",
-      "latitude": 49.5492506,
-      "longitude": 5.8332446,
-      "address": "158A Route de Longwy, 8431 Rodange",
+      "brand": "Esso",
+      "brandWikidata": "Q867662",
+      "latitude": 49.5492886,
+      "longitude": 5.833162,
+      "address": "158A Route de Longwy, 4831 Rodange",
       "fuelTypes": [],
       "services": [
         {
@@ -2068,7 +2072,7 @@
           "source": "nearby"
         }
       ],
-      "osmUrl": "https://www.openstreetmap.org/node/1072256134"
+      "osmUrl": "https://www.openstreetmap.org/node/14443892314"
     },
     {
       "id": "node/14364606439",
@@ -2235,6 +2239,7 @@
       "id": "node/1290081904",
       "name": "Gulf",
       "brand": "Gulf",
+      "brandWikidata": "Q5617505",
       "latitude": 49.7084771,
       "longitude": 6.488741,
       "fuelTypes": [
@@ -2932,7 +2937,7 @@
       "id": "node/1480020970",
       "name": "Q8",
       "brand": "Q8",
-      "brandWikidata": "Q1634762",
+      "brandWikidata": "Q4119207",
       "latitude": 49.4660674,
       "longitude": 6.0362419,
       "address": "19 Rue de l'Usine, 3754 Rumelange",
@@ -4303,6 +4308,8 @@
     {
       "id": "node/13089118311",
       "name": "Station-service Aral",
+      "brand": "E.Leclerc",
+      "brandWikidata": "Q1273376",
       "latitude": 49.5500361,
       "longitude": 5.8396447,
       "fuelTypes": [],
@@ -4492,7 +4499,7 @@
     {
       "id": "node/1480022294",
       "name": "Total",
-      "brand": "Total",
+      "brand": "TotalEnergies",
       "brandWikidata": "Q154037",
       "latitude": 49.4583982,
       "longitude": 6.0310651,
@@ -4508,7 +4515,7 @@
     {
       "id": "node/1480064027",
       "name": "Total",
-      "brand": "Total",
+      "brand": "TotalEnergies",
       "brandWikidata": "Q154037",
       "latitude": 49.4521065,
       "longitude": 6.0262426,
@@ -4550,7 +4557,7 @@
     {
       "id": "node/203144678",
       "name": "Total",
-      "brand": "Total",
+      "brand": "TotalEnergies",
       "brandWikidata": "Q154037",
       "latitude": 49.5311578,
       "longitude": 6.1232577,
@@ -4622,7 +4629,7 @@
     {
       "id": "node/3664036638",
       "name": "Total",
-      "brand": "Total",
+      "brand": "TotalEnergies",
       "brandWikidata": "Q154037",
       "latitude": 50.0511428,
       "longitude": 5.9089812,
@@ -5053,7 +5060,7 @@
     {
       "id": "way/1012421927",
       "name": "Total Rodange",
-      "brand": "Total",
+      "brand": "TotalEnergies",
       "brandWikidata": "Q154037",
       "latitude": 49.5444805,
       "longitude": 5.8207536,
