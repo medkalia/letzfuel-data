@@ -6,7 +6,10 @@ brand, address, opening hours, available fuels and on-site services.
 Both files are regenerated weekly by
 [a scheduled workflow](.github/workflows/refresh.yml) and read at runtime by the
 LetzFuel apps, so improvements made in OpenStreetMap reach people without
-waiting for an app release.
+waiting for an app release. The workflow runs daily but only rebuilds a snapshot
+that is six days old, so a refresh lost to an Overpass outage is retried the
+next day. While the published snapshot is under ten days old, such an outage
+ends the run with a warning instead of a failure.
 
 | File | Contents | Read by |
 | --- | --- | --- |
@@ -31,8 +34,11 @@ produced from this file must carry the same attribution.
 ## Regenerating by hand
 
 ```bash
-node update-stations.mjs
+REFRESH_AFTER_DAYS=0 node update-stations.mjs
 ```
+
+Without `REFRESH_AFTER_DAYS=0` the script leaves a snapshot younger than six days
+alone.
 
 Requires only Node 18+ — no dependencies. The script queries several Overpass
 mirrors in turn, refuses to write a result that would shrink any one country's

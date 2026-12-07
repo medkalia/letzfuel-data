@@ -16,6 +16,7 @@ const OVERPASS_URLS = [
   'https://overpass-api.de/api/interpreter',
   'https://overpass.kumi.systems/api/interpreter',
   'https://overpass.private.coffee/api/interpreter',
+  'https://maps.mail.ru/osm/tools/overpass/api/interpreter',
 ];
 const OVERPASS_ROUNDS = 4;
 const OVERPASS_RETRY_DELAY_MS = 30_000;
@@ -24,6 +25,17 @@ const OVERPASS_RETRY_DELAY_MS = 30_000;
 // Belgium alone is ~3,000 stations and takes over a minute of server time, so
 // the old 180s budget was not enough once it joined Luxembourg.
 const OVERPASS_TIMEOUT_MS = 900_000;
+const DAY_MS = 24 * 60 * 60 * 1000;
+// The workflow runs daily so that a failed refresh is retried the next morning
+// rather than a week later, but the data is only republished weekly: a run
+// finding a snapshot younger than this leaves it alone.
+const REFRESH_AFTER_DAYS = Number(process.env.REFRESH_AFTER_DAYS ?? 6);
+// Overpass outages routinely last hours and every public mirror can be down at
+// once (2026-08-24, 2026-08-31 and 2026-12-07 all failed that way). While the
+// published snapshot is younger than this, such a run is a warning and the next
+// day's run tries again; only a snapshot this old fails the job and asks for a
+// human.
+const STALE_AFTER_DAYS = Number(process.env.STALE_AFTER_DAYS ?? 10);
 // Two files from one run. LetzFuel 1.0 reads stations.snapshot.json and takes
 // every station in it that is not French for a Luxembourg one, so Belgian
 // stations there would each wear Luxembourg's regulated maximum. That file
@@ -227,17 +239,40 @@ async function askOverpass(url, query) {
     signal: AbortSignal.timeout(OVERPASS_TIMEOUT_MS),
   });
 
+  const body = await response.text();
+
   if (!response.ok) {
-    throw new Error(`${response.status} ${response.statusText}`);
+    throw new Error(`${response.status} ${response.statusText}${overpassError(body)}`);
   }
 
-  const payload = await response.json();
+  // A broken or overloaded mirror answers 200 with an HTML error page rather
+  // than JSON.
+  let payload;
+  try {
+    payload = JSON.parse(body);
+  } catch {
+    throw new Error(`answered with a non-JSON page${overpassError(body) || ''}`);
+  }
+
+  // A query that hits its time or memory limit returns what it had so far,
+  // with the reason in `remark`: a truncated result, not a successful one.
+  if (payload.remark) {
+    throw new Error(`stopped early: ${payload.remark}`);
+  }
   if (!Array.isArray(payload.elements) || payload.elements.length === 0) {
     throw new Error('returned no elements');
   }
 
   return payload;
 }
+
+/** The error Overpass wrote into an HTML page, if there is one. */
+function overpassError(body) {
+  const match = body.match(/<strong[^>]*>\s*Error<\/strong>:?\s*([^<]+)/i);
+  return match ? `: ${match[1].trim()}` : '';
+}
+
+class OverpassUnavailable extends Error {}
 
 async function queryOverpass(countryCode) {
   const query = queryFor(countryCode);
@@ -275,7 +310,7 @@ async function queryOverpass(countryCode) {
     .map(([url, reason]) => `${url}: ${reason}`)
     .join('\n');
 
-  throw new Error(
+  throw new OverpassUnavailable(
     `Every Overpass mirror failed ${OVERPASS_ROUNDS} times for ${countryCode}.\n${detail}`,
   );
 }
@@ -361,7 +396,44 @@ function previousCountryCount(previous, countryCode) {
 }
 
 async function main() {
-  const previous = await readPreviousSnapshot();
+  const published = await readPublishedSnapshot();
+  const age = snapshotAgeDays(published);
+
+  if (age !== null && age < REFRESH_AFTER_DAYS) {
+    console.log(
+      `The published snapshot is ${age.toFixed(1)} days old; it is refreshed ` +
+        `after ${REFRESH_AFTER_DAYS}. Nothing to do.`,
+    );
+    return;
+  }
+
+  try {
+    await refresh();
+  } catch (error) {
+    if (error instanceof OverpassUnavailable && age !== null && age < STALE_AFTER_DAYS) {
+      // Annotated rather than failed: installed apps keep the published
+      // snapshot, and tomorrow's run tries again.
+      console.log(error.message);
+      console.log(
+        `::warning title=Overpass unavailable::Every Overpass mirror failed. The ` +
+          `published snapshot is ${age.toFixed(1)} days old, so it stays in place ` +
+          `and tomorrow's run retries. The job fails once it is ${STALE_AFTER_DAYS} days old.`,
+      );
+      return;
+    }
+    throw error;
+  }
+}
+
+function snapshotAgeDays(snapshot) {
+  const generatedAt = Date.parse(snapshot?.generatedAt ?? '');
+  return Number.isFinite(generatedAt) ? (Date.now() - generatedAt) / DAY_MS : null;
+}
+
+async function refresh() {
+  const previous = process.argv.includes('--force')
+    ? null
+    : await readPublishedSnapshot();
   const collected = [];
   let osmTimestamp = null;
 
@@ -424,11 +496,7 @@ async function main() {
   }
 }
 
-async function readPreviousSnapshot() {
-  if (process.argv.includes('--force')) {
-    return null;
-  }
-
+async function readPublishedSnapshot() {
   // Before the versioned file exists, the Luxembourg-only one is the history:
   // it is unstamped, which previousCountryCount already reads as Luxembourg.
   for (const file of [OUTPUT_FILE, LEGACY_OUTPUT_FILE]) {

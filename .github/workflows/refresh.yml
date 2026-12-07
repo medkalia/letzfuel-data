@@ -3,9 +3,13 @@ name: Refresh station snapshot
 # Installed LetzFuel apps read the snapshots from this repository at runtime,
 # so republishing them weekly delivers OpenStreetMap improvements — new opening
 # hours, services and fuel types — without an app release.
+#
+# It runs daily, but the generator only queries OpenStreetMap once the published
+# snapshot is six days old, so the data still changes weekly while a run lost to
+# an Overpass outage is retried the next morning instead of a week later.
 on:
   schedule:
-    - cron: '17 4 * * 1'
+    - cron: '17 4 * * *'
   workflow_dispatch:
 
 permissions:
@@ -32,6 +36,9 @@ jobs:
       # to install.
       - name: Regenerate from OpenStreetMap
         run: node update-stations.mjs
+        env:
+          # A run started by hand refreshes whatever the snapshot's age.
+          REFRESH_AFTER_DAYS: ${{ github.event_name == 'workflow_dispatch' && '0' || '6' }}
 
       - name: Publish if the data changed
         run: |
