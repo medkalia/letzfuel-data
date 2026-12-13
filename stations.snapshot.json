@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T16:55:22.326Z",
-  "osmTimestamp": "2026-12-07T16:51:45Z",
+  "generatedAt": "2026-12-13T19:08:32.567Z",
+  "osmTimestamp": "2026-12-13T19:02:39Z",
   "attribution": "© OpenStreetMap contributors",
   "licenseUrl": "https://www.openstreetmap.org/copyright",
   "stations": [
@@ -303,6 +303,7 @@
       "id": "node/1796974601",
       "name": "Aral",
       "brand": "Aral",
+      "brandWikidata": "Q565734",
       "latitude": 49.8746635,
       "longitude": 5.9306085,
       "address": "5 Bousserstrooss, 9144 Hierheck",
@@ -4586,7 +4587,7 @@
     {
       "id": "node/246774758",
       "name": "Total",
-      "brand": "Total",
+      "brand": "TotalEnergies",
       "brandWikidata": "Q154037",
       "latitude": 50.0524638,
       "longitude": 6.071686,

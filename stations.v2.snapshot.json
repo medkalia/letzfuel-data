@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T16:55:22.326Z",
-  "osmTimestamp": "2026-12-07T16:51:45Z",
+  "generatedAt": "2026-12-13T19:08:32.567Z",
+  "osmTimestamp": "2026-12-13T19:02:39Z",
   "attribution": "© OpenStreetMap contributors",
   "licenseUrl": "https://www.openstreetmap.org/copyright",
   "stations": [
@@ -316,6 +316,7 @@
       "id": "node/1796974601",
       "name": "Aral",
       "brand": "Aral",
+      "brandWikidata": "Q565734",
       "country": "LU",
       "latitude": 49.8746635,
       "longitude": 5.9306085,
@@ -4793,7 +4794,7 @@
     {
       "id": "node/246774758",
       "name": "Total",
-      "brand": "Total",
+      "brand": "TotalEnergies",
       "brandWikidata": "Q154037",
       "country": "LU",
       "latitude": 50.0524638,
@@ -9621,7 +9622,13 @@
         "Diesel",
         "CNG"
       ],
-      "services": [],
+      "services": [
+        {
+          "id": "air",
+          "label": "Air pump",
+          "source": "station"
+        }
+      ],
       "website": "https://customer.dats24.be/wps/portal/datscustomer/nl/b2c/locator#!/4466",
       "osmUrl": "https://www.openstreetmap.org/node/7086295313"
     },
@@ -15972,8 +15979,8 @@
       "brand": "Esso",
       "brandWikidata": "Q867662",
       "country": "BE",
-      "latitude": 50.5877146,
-      "longitude": 4.0889981,
+      "latitude": 50.5877033,
+      "longitude": 4.0890233,
       "fuelTypes": [
         "Super 95",
         "Super 98",
@@ -20515,16 +20522,6 @@
       "fuelTypes": [],
       "services": [],
       "osmUrl": "https://www.openstreetmap.org/node/6003274957"
-    },
-    {
-      "id": "node/6306390089",
-      "name": "Fuel station",
-      "country": "BE",
-      "latitude": 50.6669811,
-      "longitude": 5.6896505,
-      "fuelTypes": [],
-      "services": [],
-      "osmUrl": "https://www.openstreetmap.org/node/6306390089"
     },
     {
       "id": "node/7504260356",
@@ -27117,6 +27114,17 @@
       "osmUrl": "https://www.openstreetmap.org/way/1354197264"
     },
     {
+      "id": "node/6306390089",
+      "name": "L'Express Carburants",
+      "country": "BE",
+      "latitude": 50.6669811,
+      "longitude": 5.6896505,
+      "address": "1 Rue de la Paix, 4671 Barchon",
+      "fuelTypes": [],
+      "services": [],
+      "osmUrl": "https://www.openstreetmap.org/node/6306390089"
+    },
+    {
       "id": "way/219668949",
       "name": "L&E",
       "country": "BE",
@@ -29594,7 +29602,11 @@
       "country": "BE",
       "latitude": 51.2903143,
       "longitude": 4.4452101,
-      "fuelTypes": [],
+      "fuelTypes": [
+        "Super 95",
+        "Super 98",
+        "Diesel"
+      ],
       "services": [
         {
           "id": "food",
@@ -31112,6 +31124,16 @@
       "osmUrl": "https://www.openstreetmap.org/node/13468629161"
     },
     {
+      "id": "node/13929760375",
+      "name": "Maes",
+      "country": "BE",
+      "latitude": 50.8453897,
+      "longitude": 3.8255041,
+      "fuelTypes": [],
+      "services": [],
+      "osmUrl": "https://www.openstreetmap.org/node/13929760375"
+    },
+    {
       "id": "node/14281813011",
       "name": "Maes",
       "brand": "Maes",
@@ -31327,23 +31349,6 @@
       ],
       "website": "https://www.maes-oil.be/nl/tankstation/boortmeerbeek-maes/",
       "osmUrl": "https://www.openstreetmap.org/node/245858512"
-    },
-    {
-      "id": "node/253665120",
-      "name": "Maes",
-      "brand": "Maes",
-      "country": "BE",
-      "latitude": 51.1560891,
-      "longitude": 4.4601796,
-      "address": "192 Hovestraat, 2650 Edegem",
-      "fuelTypes": [
-        "Super 95",
-        "Super 98",
-        "Diesel"
-      ],
-      "services": [],
-      "website": "https://www.maes-oil.be/nl/tankstation/edegem-maes/",
-      "osmUrl": "https://www.openstreetmap.org/node/253665120"
     },
     {
       "id": "node/260451360",
@@ -44214,7 +44219,11 @@
       "latitude": 51.2984892,
       "longitude": 4.4392941,
       "address": "350 Antwerpsesteenweg, 2950 Kapellen",
-      "fuelTypes": [],
+      "fuelTypes": [
+        "Super 95",
+        "Super 98",
+        "Diesel"
+      ],
       "services": [
         {
           "id": "food",
@@ -44227,6 +44236,7 @@
           "source": "nearby"
         }
       ],
+      "website": "https://www.q8.be/nl/stations/q8-easy-kapellen",
       "osmUrl": "https://www.openstreetmap.org/way/368945518"
     },
     {
@@ -44717,6 +44727,21 @@
       "services": [],
       "website": "https://www.q8.be/nl/stations/q8-easy-nijlen-kessel",
       "osmUrl": "https://www.openstreetmap.org/way/1452002180"
+    },
+    {
+      "id": "way/1592852158",
+      "name": "Q8 Easy Schriek",
+      "brand": "Q8 Easy",
+      "brandWikidata": "Q1806948",
+      "country": "BE",
+      "latitude": 51.0405568,
+      "longitude": 4.6658321,
+      "address": "131 Schriekstraat, 2223 Schriek",
+      "openingHours": "24/7",
+      "fuelTypes": [],
+      "services": [],
+      "website": "https://www.q8.be/nl/stations/q8-easy-schriek",
+      "osmUrl": "https://www.openstreetmap.org/way/1592852158"
     },
     {
       "id": "node/245801351",
@@ -46141,6 +46166,24 @@
       "services": [],
       "website": "https://find.shell.com/be/fuel/10046981-tienen-ove/nl_NL",
       "osmUrl": "https://www.openstreetmap.org/node/245778788"
+    },
+    {
+      "id": "node/253665120",
+      "name": "Shell",
+      "brand": "Shell",
+      "brandWikidata": "Q110716465",
+      "country": "BE",
+      "latitude": 51.1560891,
+      "longitude": 4.4601796,
+      "address": "192 Hovestraat, 2650 Edegem",
+      "fuelTypes": [
+        "Super 95",
+        "Super 98",
+        "Diesel"
+      ],
+      "services": [],
+      "website": "https://www.maesmobility.be/nl/tankstation/shell-edegem",
+      "osmUrl": "https://www.openstreetmap.org/node/253665120"
     },
     {
       "id": "node/3066558993",
@@ -49027,7 +49070,7 @@
         "Diesel"
       ],
       "services": [],
-      "website": "https://www.maes-oil.be/nl/tankstation/edegem-shell/",
+      "website": "https://www.maesmobility.be/nl/tankstation/edegem-shell",
       "osmUrl": "https://www.openstreetmap.org/node/564657541"
     },
     {
@@ -50830,20 +50873,6 @@
         }
       ],
       "osmUrl": "https://www.openstreetmap.org/way/112667471"
-    },
-    {
-      "id": "node/6938145620",
-      "name": "Staelens Truck",
-      "brand": "Staelens",
-      "country": "BE",
-      "latitude": 51.1449679,
-      "longitude": 3.4280376,
-      "address": "Knokkebaan, 9910 Knesselare",
-      "fuelTypes": [
-        "Diesel"
-      ],
-      "services": [],
-      "osmUrl": "https://www.openstreetmap.org/node/6938145620"
     },
     {
       "id": "node/5358465685",
@@ -54109,6 +54138,23 @@
       "osmUrl": "https://www.openstreetmap.org/node/6938095916"
     },
     {
+      "id": "node/6938145620",
+      "name": "TinQ",
+      "brand": "TinQ",
+      "country": "BE",
+      "latitude": 51.1449679,
+      "longitude": 3.4280376,
+      "address": "Knokkebaan, 9910 Knesselare",
+      "fuelTypes": [
+        "Super 95",
+        "Super 98",
+        "Diesel"
+      ],
+      "services": [],
+      "website": "https://www.tinq.be/tankstations/tinq-knesselare#default",
+      "osmUrl": "https://www.openstreetmap.org/node/6938145620"
+    },
+    {
       "id": "way/111746680",
       "name": "TinQ",
       "brand": "TinQ",
@@ -57233,16 +57279,6 @@
       "services": [],
       "website": "https://store.totalenergies.be/fr_BE/NB001329",
       "osmUrl": "https://www.openstreetmap.org/node/1391111439"
-    },
-    {
-      "id": "node/13929760375",
-      "name": "TotalEnergies",
-      "country": "BE",
-      "latitude": 50.8453897,
-      "longitude": 3.8255041,
-      "fuelTypes": [],
-      "services": [],
-      "osmUrl": "https://www.openstreetmap.org/node/13929760375"
     },
     {
       "id": "node/14172934404",
@@ -62086,6 +62122,18 @@
       ],
       "website": "https://store.totalenergies.be/nl_BE/NB000941",
       "osmUrl": "https://www.openstreetmap.org/way/151401730"
+    },
+    {
+      "id": "way/1592852147",
+      "name": "TotalEnergies",
+      "brand": "TotalEnergies",
+      "brandWikidata": "Q154037",
+      "country": "BE",
+      "latitude": 51.0264803,
+      "longitude": 4.6391861,
+      "fuelTypes": [],
+      "services": [],
+      "osmUrl": "https://www.openstreetmap.org/way/1592852147"
     },
     {
       "id": "way/166708559",
