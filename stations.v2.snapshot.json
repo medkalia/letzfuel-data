@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-13T19:08:32.567Z",
-  "osmTimestamp": "2026-12-13T19:02:39Z",
+  "generatedAt": "2026-12-20T10:08:52.787Z",
+  "osmTimestamp": "2026-12-20T10:05:21Z",
   "attribution": "© OpenStreetMap contributors",
   "licenseUrl": "https://www.openstreetmap.org/copyright",
   "stations": [
@@ -135,14 +135,19 @@
       "brand": "Aral",
       "brandWikidata": "Q565734",
       "country": "LU",
-      "latitude": 49.8510604,
-      "longitude": 6.1129957,
+      "latitude": 49.8510137,
+      "longitude": 6.1131499,
       "fuelTypes": [],
       "services": [
         {
           "id": "air",
           "label": "Air pump",
           "source": "station"
+        },
+        {
+          "id": "evCharging",
+          "label": "EV charging",
+          "source": "nearby"
         },
         {
           "id": "shop",
@@ -1207,20 +1212,6 @@
       "osmUrl": "https://www.openstreetmap.org/node/9241501995"
     },
     {
-      "id": "node/11585193680",
-      "name": "Autocenter Goedert",
-      "country": "LU",
-      "latitude": 49.5476084,
-      "longitude": 6.3596669,
-      "fuelTypes": [
-        "Super 95",
-        "Super 98",
-        "Diesel"
-      ],
-      "services": [],
-      "osmUrl": "https://www.openstreetmap.org/node/11585193680"
-    },
-    {
       "id": "way/127414824",
       "name": "Berchem-Est",
       "brand": "Q8",
@@ -1348,6 +1339,18 @@
         }
       ],
       "osmUrl": "https://www.openstreetmap.org/node/1727795180"
+    },
+    {
+      "id": "node/324058751",
+      "name": "BP",
+      "brand": "BP",
+      "brandWikidata": "Q152057",
+      "country": "LU",
+      "latitude": 49.5216958,
+      "longitude": 6.0105832,
+      "fuelTypes": [],
+      "services": [],
+      "osmUrl": "https://www.openstreetmap.org/node/324058751"
     },
     {
       "id": "way/117589688",
@@ -2291,48 +2294,6 @@
       "fuelTypes": [],
       "services": [],
       "osmUrl": "https://www.openstreetmap.org/way/250526205"
-    },
-    {
-      "id": "node/1264036516",
-      "name": "Goedert",
-      "country": "LU",
-      "latitude": 49.5076975,
-      "longitude": 6.1919538,
-      "address": "42 Robert-Schuman-Strooss, 5751 Frisange",
-      "fuelTypes": [],
-      "services": [
-        {
-          "id": "air",
-          "label": "Air pump",
-          "source": "station"
-        },
-        {
-          "id": "shop",
-          "label": "Shop",
-          "source": "nearby"
-        },
-        {
-          "id": "food",
-          "label": "Food",
-          "source": "nearby"
-        },
-        {
-          "id": "carWash",
-          "label": "Car wash",
-          "source": "nearby"
-        }
-      ],
-      "osmUrl": "https://www.openstreetmap.org/node/1264036516"
-    },
-    {
-      "id": "node/324058751",
-      "name": "Goedert",
-      "country": "LU",
-      "latitude": 49.5216958,
-      "longitude": 6.0105832,
-      "fuelTypes": [],
-      "services": [],
-      "osmUrl": "https://www.openstreetmap.org/node/324058751"
     },
     {
       "id": "node/1290081904",
@@ -4122,7 +4083,13 @@
       "latitude": 49.5481185,
       "longitude": 6.3595891,
       "fuelTypes": [],
-      "services": [],
+      "services": [
+        {
+          "id": "shop",
+          "label": "Shop",
+          "source": "nearby"
+        }
+      ],
       "osmUrl": "https://www.openstreetmap.org/relation/16450977"
     },
     {
@@ -4433,6 +4400,66 @@
       "osmUrl": "https://www.openstreetmap.org/way/130532615"
     },
     {
+      "id": "node/1264036516",
+      "name": "Station Goedert Frisange",
+      "brand": "Goedert",
+      "country": "LU",
+      "latitude": 49.5076975,
+      "longitude": 6.1919538,
+      "address": "42 Robert-Schuman-Strooss, 5751 Frisange",
+      "openingHours": "Mo-Su 07:00-22:00",
+      "fuelTypes": [],
+      "services": [
+        {
+          "id": "air",
+          "label": "Air pump",
+          "source": "station"
+        },
+        {
+          "id": "shop",
+          "label": "Shop",
+          "source": "nearby"
+        },
+        {
+          "id": "food",
+          "label": "Food",
+          "source": "nearby"
+        },
+        {
+          "id": "carWash",
+          "label": "Car wash",
+          "source": "nearby"
+        }
+      ],
+      "phone": "+352 48 87 66 961",
+      "website": "https://www.autocentergoedert.lu/",
+      "osmUrl": "https://www.openstreetmap.org/node/1264036516"
+    },
+    {
+      "id": "node/11585193680",
+      "name": "Station Goedert Remich",
+      "brand": "Goedert",
+      "country": "LU",
+      "latitude": 49.5476084,
+      "longitude": 6.3596669,
+      "openingHours": "Mo-Su 06:30-22:00",
+      "fuelTypes": [
+        "Super 95",
+        "Super 98",
+        "Diesel"
+      ],
+      "services": [
+        {
+          "id": "shop",
+          "label": "Shop",
+          "source": "nearby"
+        }
+      ],
+      "phone": "+352 48 87 66 761",
+      "website": "https://www.autocentergoedert.lu/",
+      "osmUrl": "https://www.openstreetmap.org/node/11585193680"
+    },
+    {
       "id": "node/14026685101",
       "name": "Station Goedert Remich",
       "country": "LU",
@@ -4440,7 +4467,13 @@
       "longitude": 6.3599307,
       "address": "23 Route de l'Europe, 5531",
       "fuelTypes": [],
-      "services": [],
+      "services": [
+        {
+          "id": "shop",
+          "label": "Shop",
+          "source": "nearby"
+        }
+      ],
       "osmUrl": "https://www.openstreetmap.org/node/14026685101"
     },
     {
@@ -4959,6 +4992,11 @@
           "id": "atm",
           "label": "ATM",
           "source": "nearby"
+        },
+        {
+          "id": "shop",
+          "label": "Shop",
+          "source": "nearby"
         }
       ],
       "osmUrl": "https://www.openstreetmap.org/way/238035098"
@@ -4992,11 +5030,6 @@
       "address": "5 Schengerwis, 5439 Remerschen",
       "fuelTypes": [],
       "services": [
-        {
-          "id": "food",
-          "label": "Food",
-          "source": "nearby"
-        },
         {
           "id": "atm",
           "label": "ATM",
@@ -6854,6 +6887,7 @@
       "country": "BE",
       "latitude": 50.577919,
       "longitude": 4.066709,
+      "openingHours": "24/7",
       "fuelTypes": [],
       "services": [],
       "osmUrl": "https://www.openstreetmap.org/node/6822785473"
@@ -11701,13 +11735,20 @@
       "latitude": 50.1660443,
       "longitude": 5.2110194,
       "address": "52 Rue de Dinant, 5580 Rochefort",
+      "openingHours": "Mo-Su,PH 00:00+",
       "fuelTypes": [
         "Super 95",
         "Super 95 E10",
         "Super 98",
         "Diesel"
       ],
-      "services": [],
+      "services": [
+        {
+          "id": "air",
+          "label": "Air pump",
+          "source": "station"
+        }
+      ],
       "osmUrl": "https://www.openstreetmap.org/node/6326886254"
     },
     {
@@ -13673,6 +13714,26 @@
       "fuelTypes": [],
       "services": [],
       "osmUrl": "https://www.openstreetmap.org/node/255020556"
+    },
+    {
+      "id": "node/2578700139",
+      "name": "Esso",
+      "brand": "Esso",
+      "brandWikidata": "Q867662",
+      "country": "BE",
+      "latitude": 51.270911,
+      "longitude": 4.4586319,
+      "address": "71 Kapelsesteenweg, 2180 Ekeren",
+      "openingHours": "Mo-Su 06:00-21:00",
+      "fuelTypes": [
+        "Super 95",
+        "Super 98",
+        "Diesel",
+        "LPG"
+      ],
+      "services": [],
+      "website": "https://www.maesmobility.be/nl/tankstation/esso-ekeren/",
+      "osmUrl": "https://www.openstreetmap.org/node/2578700139"
     },
     {
       "id": "node/2661320899",
@@ -27206,7 +27267,13 @@
       "longitude": 4.65801,
       "address": "211 Mechelbaan, 2580 Beerzel",
       "fuelTypes": [],
-      "services": [],
+      "services": [
+        {
+          "id": "evCharging",
+          "label": "EV charging",
+          "source": "nearby"
+        }
+      ],
       "phone": "+32 15 76 28 05;+32 475 29 18 78",
       "website": "https://www.mazoutchris.be/nl/contacteer-ons-",
       "osmUrl": "https://www.openstreetmap.org/way/255554067"
@@ -38888,6 +38955,11 @@
       ],
       "services": [
         {
+          "id": "air",
+          "label": "Air pump",
+          "source": "station"
+        },
+        {
           "id": "carWash",
           "label": "Car wash",
           "source": "nearby"
@@ -41989,8 +42061,8 @@
       "brand": "Q8 Easy",
       "brandWikidata": "Q1806948",
       "country": "BE",
-      "latitude": 51.1061775,
-      "longitude": 4.3681987,
+      "latitude": 51.1061758,
+      "longitude": 4.3682014,
       "fuelTypes": [
         "Super 95",
         "Super 98",
@@ -52209,26 +52281,6 @@
       "osmUrl": "https://www.openstreetmap.org/node/2404864143"
     },
     {
-      "id": "node/2578700139",
-      "name": "Texaco",
-      "brand": "Texaco",
-      "brandWikidata": "Q775060",
-      "country": "BE",
-      "latitude": 51.270911,
-      "longitude": 4.4586319,
-      "address": "71 Kapelsesteenweg, 2180 Ekeren",
-      "openingHours": "Mo-Su 06:00-21:00",
-      "fuelTypes": [
-        "Super 95",
-        "Super 98",
-        "Diesel",
-        "LPG"
-      ],
-      "services": [],
-      "website": "https://www.texaco.be/nl-be/tankstations/detail/ntmcaweyapgw9jysum9pud7x3",
-      "osmUrl": "https://www.openstreetmap.org/node/2578700139"
-    },
-    {
       "id": "node/258174288",
       "name": "Texaco",
       "brand": "Texaco",
@@ -56273,15 +56325,16 @@
       "osmUrl": "https://www.openstreetmap.org/node/416822470"
     },
     {
-      "id": "way/248441415",
+      "id": "way/1594358963",
       "name": "Total Strée",
+      "brand": "Totalenergies",
       "country": "BE",
-      "latitude": 50.4990166,
-      "longitude": 5.3116008,
+      "latitude": 50.4989146,
+      "longitude": 5.3115009,
       "address": "86 Route de Strée",
       "fuelTypes": [],
       "services": [],
-      "osmUrl": "https://www.openstreetmap.org/way/248441415"
+      "osmUrl": "https://www.openstreetmap.org/way/1594358963"
     },
     {
       "id": "node/1786674088",
