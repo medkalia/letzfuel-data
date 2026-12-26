@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T10:08:52.787Z",
-  "osmTimestamp": "2026-12-20T10:05:21Z",
+  "generatedAt": "2026-12-26T10:57:07.581Z",
+  "osmTimestamp": "2026-12-26T10:53:06Z",
   "attribution": "© OpenStreetMap contributors",
   "licenseUrl": "https://www.openstreetmap.org/copyright",
   "stations": [
@@ -14686,30 +14686,6 @@
       "osmUrl": "https://www.openstreetmap.org/node/6421768366"
     },
     {
-      "id": "node/6538133247",
-      "name": "Esso",
-      "brand": "Esso",
-      "brandWikidata": "Q867662",
-      "country": "BE",
-      "latitude": 50.7140091,
-      "longitude": 3.5791414,
-      "address": "96 Chaussée de Renaix, 7912 Dergneau",
-      "fuelTypes": [
-        "Super 95",
-        "Super 98",
-        "Diesel"
-      ],
-      "services": [
-        {
-          "id": "food",
-          "label": "Food",
-          "source": "nearby"
-        }
-      ],
-      "website": "https://www.maes-oil.be/fr/station-service/dergneau-esso/",
-      "osmUrl": "https://www.openstreetmap.org/node/6538133247"
-    },
-    {
       "id": "node/6635576548",
       "name": "Esso",
       "brand": "Esso",
@@ -17634,6 +17610,11 @@
         {
           "id": "carWash",
           "label": "Car wash",
+          "source": "nearby"
+        },
+        {
+          "id": "evCharging",
+          "label": "EV charging",
           "source": "nearby"
         }
       ],
@@ -28181,24 +28162,6 @@
       "osmUrl": "https://www.openstreetmap.org/node/1768091233"
     },
     {
-      "id": "node/1768115718",
-      "name": "Lukoil",
-      "brand": "Lukoil",
-      "brandWikidata": "Q329347",
-      "country": "BE",
-      "latitude": 50.4782682,
-      "longitude": 5.6957717,
-      "openingHours": "Mo-Fr 06:30-20:00; Sa 08:00-20:00; Su 09:00-19:00",
-      "fuelTypes": [
-        "Super 95",
-        "Super 98",
-        "Diesel",
-        "LPG"
-      ],
-      "services": [],
-      "osmUrl": "https://www.openstreetmap.org/node/1768115718"
-    },
-    {
       "id": "node/1888987218",
       "name": "Lukoil",
       "brand": "Lukoil",
@@ -30638,6 +30601,25 @@
       "osmUrl": "https://www.openstreetmap.org/way/671106331"
     },
     {
+      "id": "way/787372758",
+      "name": "Lukoil",
+      "brand": "Lukoil",
+      "brandWikidata": "Q329347",
+      "country": "BE",
+      "latitude": 50.47824,
+      "longitude": 5.6957916,
+      "address": "Avenue de la Porallée, 4920 Aywaille",
+      "fuelTypes": [
+        "Super 95",
+        "Super 95 E10",
+        "Super 98",
+        "Diesel",
+        "LPG"
+      ],
+      "services": [],
+      "osmUrl": "https://www.openstreetmap.org/way/787372758"
+    },
+    {
       "id": "way/87453190",
       "name": "Lukoil",
       "brand": "Lukoil",
@@ -31886,6 +31868,29 @@
       "services": [],
       "website": "https://www.maes-oil.be/nl/tankstation/bassevelde-maes/",
       "osmUrl": "https://www.openstreetmap.org/node/6399567564"
+    },
+    {
+      "id": "node/6538133247",
+      "name": "Maes",
+      "brand": "Maes",
+      "country": "BE",
+      "latitude": 50.7140091,
+      "longitude": 3.5791414,
+      "address": "96 Chaussée de Renaix, 7912 Dergneau",
+      "fuelTypes": [
+        "Super 95",
+        "Super 98",
+        "Diesel"
+      ],
+      "services": [
+        {
+          "id": "food",
+          "label": "Food",
+          "source": "nearby"
+        }
+      ],
+      "website": "https://www.maes-oil.be/fr/station-service/dergneau-esso/",
+      "osmUrl": "https://www.openstreetmap.org/node/6538133247"
     },
     {
       "id": "node/6661084105",
@@ -33623,8 +33628,8 @@
       "id": "node/662186949",
       "name": "Octa+",
       "country": "BE",
-      "latitude": 50.9337045,
-      "longitude": 4.325577,
+      "latitude": 50.9336394,
+      "longitude": 4.3256355,
       "fuelTypes": [],
       "services": [],
       "osmUrl": "https://www.openstreetmap.org/node/662186949"
@@ -35849,13 +35854,13 @@
       "osmUrl": "https://www.openstreetmap.org/node/6935281249"
     },
     {
-      "id": "way/422815269",
+      "id": "node/14516332141",
       "name": "Power Zulte",
       "brand": "Power",
       "brandWikidata": "Q98380874",
       "country": "BE",
-      "latitude": 50.9071204,
-      "longitude": 3.4498771,
+      "latitude": 50.9071307,
+      "longitude": 3.4498432,
       "address": "103 Waregemstraat, 9870 Zulte",
       "openingHours": "24/7",
       "fuelTypes": [
@@ -35865,7 +35870,7 @@
       ],
       "services": [],
       "website": "https://www.poweroil.be/nl/vind-een-tankstation/power-zulte-1",
-      "osmUrl": "https://www.openstreetmap.org/way/422815269"
+      "osmUrl": "https://www.openstreetmap.org/node/14516332141"
     },
     {
       "id": "node/6881915188",
@@ -36900,24 +36905,6 @@
       "fuelTypes": [],
       "services": [],
       "osmUrl": "https://www.openstreetmap.org/node/1747923329"
-    },
-    {
-      "id": "node/1768116522",
-      "name": "Q8",
-      "brand": "Q8",
-      "brandWikidata": "Q1634762",
-      "country": "BE",
-      "latitude": 50.4786232,
-      "longitude": 5.6966005,
-      "fuelTypes": [],
-      "services": [
-        {
-          "id": "food",
-          "label": "Food",
-          "source": "nearby"
-        }
-      ],
-      "osmUrl": "https://www.openstreetmap.org/node/1768116522"
     },
     {
       "id": "node/1768123372",
@@ -41220,6 +41207,30 @@
       "osmUrl": "https://www.openstreetmap.org/way/750912697"
     },
     {
+      "id": "way/787372760",
+      "name": "Q8",
+      "brand": "Q8",
+      "brandWikidata": "Q4119207",
+      "country": "BE",
+      "latitude": 50.4785153,
+      "longitude": 5.6966024,
+      "address": "Avenue Paola, 4920 Aywaille",
+      "fuelTypes": [
+        "Super 95",
+        "Super 95 E10",
+        "Super 98",
+        "Diesel"
+      ],
+      "services": [
+        {
+          "id": "food",
+          "label": "Food",
+          "source": "nearby"
+        }
+      ],
+      "osmUrl": "https://www.openstreetmap.org/way/787372760"
+    },
+    {
       "id": "way/846708068",
       "name": "Q8",
       "brand": "Q8",
@@ -44481,6 +44492,11 @@
         {
           "id": "shop",
           "label": "Shop",
+          "source": "nearby"
+        },
+        {
+          "id": "evCharging",
+          "label": "EV charging",
           "source": "nearby"
         }
       ],
