@@ -3,7 +3,7 @@
 Fuel stations in Luxembourg and Belgium, derived from OpenStreetMap: location,
 brand, address, opening hours, available fuels and on-site services.
 
-Both files are regenerated weekly by
+Both station files are regenerated weekly by
 [a scheduled workflow](.github/workflows/refresh.yml) and read at runtime by the
 LetzFuel apps, so improvements made in OpenStreetMap reach people without
 waiting for an app release. The workflow runs daily but only rebuilds a snapshot
@@ -22,14 +22,18 @@ would label Belgian forecourts with Luxembourg's regulated price. (1.1 reads it
 too, but ignores it: it is smaller than the Luxembourg and Belgium copy 1.1
 ships with.)
 
-This repository is public because the apps fetch from it directly. It holds only
-this derived dataset and the script that builds it.
+This repository is public because the apps fetch from it directly. It holds
+the station dataset, the script that builds it, and the
+[charging prices](#charging-prices).
 
 ## Attribution and licence
 
-Data © OpenStreetMap contributors, available under the
+Station data © OpenStreetMap contributors, available under the
 [Open Database Licence](https://www.openstreetmap.org/copyright). Anything
-produced from this file must carry the same attribution.
+produced from the station files must carry the same attribution.
+
+The charging prices do not come from OpenStreetMap; their sources are listed
+under [Charging prices](#charging-prices).
 
 ## Regenerating by hand
 
@@ -80,3 +84,27 @@ is not the same claim as one on the forecourt, so consumers should say which.
 Fields are omitted when OpenStreetMap has no value for them. Coverage is uneven —
 opening hours are present for roughly a quarter of stations — so treat a missing
 field as unknown rather than as absent.
+
+## Charging prices
+
+`charging-tariffs.v1.json` holds what a kilowatt-hour costs at Luxembourg's
+Chargy, SuperChargy and Bestcharge chargers, for LetzFuel's electric screens. It
+is edited by hand; the weekly refresh does not touch it.
+
+| Network | Source |
+| --- | --- |
+| Chargy, SuperChargy | [enodrive rates](https://www.enodrive.lu/en/rates), and [enoblog](https://www.enoblog.lu/fr/au-quotidien/baisse-des-tarifs-de-recharge-avec-enodrive/) for the April 2026 change |
+| Bestcharge | [Paperjam](https://en.paperjam.lu/article/charging-your-electric-car-will-cost-less-from-1-july) |
+
+Prices are in euros per kWh, VAT included. `account` is the price with an
+account (enodrive's for Chargy and SuperChargy), `adhoc` the price without one.
+
+`from` is the first day a price applies, and it holds until the next entry unless
+`to` gives the last day it is known to have applied. The oldest entry for each
+network is the price just before its first recorded change, dated the day before
+that change, so its real start is earlier. Chargy and SuperChargy prices for July
+to September 2026 could not be confirmed and are left out.
+
+To record a change, add an entry before it takes effect and set `updatedAt` to
+today's date. Apps ignore a file whose `updatedAt` is not later than the one they
+already have.
