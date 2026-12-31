@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-31",
+  "networks": [
+    {
+      "id": "chargy",
+      "name": "Chargy",
+      "source": "https://www.enodrive.lu/en/rates",
+      "prices": [
+        { "from": "2026-03-31", "to": "2026-03-31", "account": 0.5, "adhoc": 0.56 },
+        { "from": "2026-04-01", "to": "2026-06-30", "account": 0.46, "adhoc": 0.5 },
+        { "from": "2026-10-01", "account": 0.528, "adhoc": 0.568 },
+        { "from": "2027-01-01", "account": 0.564, "adhoc": 0.59 }
+      ]
+    },
+    {
+      "id": "superchargy",
+      "name": "SuperChargy",
+      "source": "https://www.enodrive.lu/en/rates",
+      "prices": [
+        { "from": "2026-03-31", "to": "2026-03-31", "account": 0.64, "adhoc": 0.6354 },
+        { "from": "2026-04-01", "to": "2026-06-30", "account": 0.54, "adhoc": 0.54 },
+        { "from": "2026-10-01", "account": 0.6185, "adhoc": 0.62 },
+        { "from": "2027-01-01", "account": 0.596, "adhoc": 0.6 }
+      ]
+    },
+    {
+      "id": "bestcharge",
+      "name": "Bestcharge",
+      "source": "https://en.paperjam.lu/article/charging-your-electric-car-will-cost-less-from-1-july",
+      "prices": [
+        { "from": "2026-06-30", "account": 0.69, "adhoc": 0.69 },
+        { "from": "2026-07-01", "account": 0.53, "adhoc": 0.53 }
+      ]
+    }
+  ]
+}
