@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T10:57:07.581Z",
-  "osmTimestamp": "2026-12-26T10:53:06Z",
+  "generatedAt": "2027-01-01T12:45:22.200Z",
+  "osmTimestamp": "2027-01-01T12:43:49Z",
   "attribution": "© OpenStreetMap contributors",
   "licenseUrl": "https://www.openstreetmap.org/copyright",
   "stations": [
@@ -12535,7 +12535,13 @@
       "fuelTypes": [
         "CNG"
       ],
-      "services": [],
+      "services": [
+        {
+          "id": "evCharging",
+          "label": "EV charging",
+          "source": "nearby"
+        }
+      ],
       "osmUrl": "https://www.openstreetmap.org/node/9648991561"
     },
     {
@@ -13734,6 +13740,28 @@
       "services": [],
       "website": "https://www.maesmobility.be/nl/tankstation/esso-ekeren/",
       "osmUrl": "https://www.openstreetmap.org/node/2578700139"
+    },
+    {
+      "id": "node/258174288",
+      "name": "Esso",
+      "brand": "Esso",
+      "brandWikidata": "Q867662",
+      "country": "BE",
+      "latitude": 51.3292432,
+      "longitude": 4.5233178,
+      "fuelTypes": [
+        "Super 95",
+        "Super 98",
+        "Diesel"
+      ],
+      "services": [
+        {
+          "id": "air",
+          "label": "Air pump",
+          "source": "station"
+        }
+      ],
+      "osmUrl": "https://www.openstreetmap.org/node/258174288"
     },
     {
       "id": "node/2661320899",
@@ -20096,22 +20124,6 @@
       "osmUrl": "https://www.openstreetmap.org/node/1485998042"
     },
     {
-      "id": "node/1659273088",
-      "name": "Fuel station",
-      "country": "BE",
-      "latitude": 50.8470855,
-      "longitude": 2.8778425,
-      "fuelTypes": [],
-      "services": [
-        {
-          "id": "evCharging",
-          "label": "EV charging",
-          "source": "nearby"
-        }
-      ],
-      "osmUrl": "https://www.openstreetmap.org/node/1659273088"
-    },
-    {
       "id": "node/1659273096",
       "name": "Fuel station",
       "country": "BE",
@@ -24044,9 +24056,10 @@
       "id": "way/142702192",
       "name": "Gabriëls",
       "brand": "Gabriëls",
+      "brandWikidata": "Q127602028",
       "country": "BE",
-      "latitude": 51.1422069,
-      "longitude": 4.8607408,
+      "latitude": 51.1422183,
+      "longitude": 4.8608022,
       "fuelTypes": [
         "Super 95",
         "Super 98",
@@ -24057,11 +24070,6 @@
           "id": "air",
           "label": "Air pump",
           "source": "station"
-        },
-        {
-          "id": "food",
-          "label": "Food",
-          "source": "nearby"
         }
       ],
       "website": "https://www.gabriels.be/nl/tankstation-vinden/gabriels-olen",
@@ -26454,6 +26462,22 @@
       ],
       "services": [],
       "osmUrl": "https://www.openstreetmap.org/node/12247740777"
+    },
+    {
+      "id": "node/1659273088",
+      "name": "HeiteS",
+      "country": "BE",
+      "latitude": 50.8470855,
+      "longitude": 2.8778425,
+      "fuelTypes": [],
+      "services": [
+        {
+          "id": "evCharging",
+          "label": "EV charging",
+          "source": "nearby"
+        }
+      ],
+      "osmUrl": "https://www.openstreetmap.org/node/1659273088"
     },
     {
       "id": "node/9503342618",
@@ -49223,6 +49247,39 @@
       "osmUrl": "https://www.openstreetmap.org/node/582604392"
     },
     {
+      "id": "node/644064591",
+      "name": "Shell Express",
+      "brand": "Shell Express",
+      "brandWikidata": "Q2289188",
+      "country": "BE",
+      "latitude": 51.0259253,
+      "longitude": 3.7112294,
+      "openingHours": "24/7",
+      "fuelTypes": [
+        "Super 95",
+        "Super 98",
+        "Diesel"
+      ],
+      "services": [
+        {
+          "id": "air",
+          "label": "Air pump",
+          "source": "station"
+        },
+        {
+          "id": "food",
+          "label": "Food",
+          "source": "nearby"
+        },
+        {
+          "id": "carWash",
+          "label": "Car wash",
+          "source": "nearby"
+        }
+      ],
+      "osmUrl": "https://www.openstreetmap.org/node/644064591"
+    },
+    {
       "id": "node/6650876262",
       "name": "Shell Express",
       "brand": "Shell Express",
@@ -50622,33 +50679,6 @@
         }
       ],
       "osmUrl": "https://www.openstreetmap.org/node/1150955176"
-    },
-    {
-      "id": "node/644064591",
-      "name": "Shell Gent Oudenaardsesteenweg",
-      "country": "BE",
-      "latitude": 51.0259253,
-      "longitude": 3.7112294,
-      "openingHours": "24/7",
-      "fuelTypes": [],
-      "services": [
-        {
-          "id": "air",
-          "label": "Air pump",
-          "source": "station"
-        },
-        {
-          "id": "food",
-          "label": "Food",
-          "source": "nearby"
-        },
-        {
-          "id": "carWash",
-          "label": "Car wash",
-          "source": "nearby"
-        }
-      ],
-      "osmUrl": "https://www.openstreetmap.org/node/644064591"
     },
     {
       "id": "node/867324139",
@@ -52297,24 +52327,6 @@
       "osmUrl": "https://www.openstreetmap.org/node/2404864143"
     },
     {
-      "id": "node/258174288",
-      "name": "Texaco",
-      "brand": "Texaco",
-      "brandWikidata": "Q775060",
-      "country": "BE",
-      "latitude": 51.3292432,
-      "longitude": 4.5233178,
-      "fuelTypes": [],
-      "services": [
-        {
-          "id": "air",
-          "label": "Air pump",
-          "source": "station"
-        }
-      ],
-      "osmUrl": "https://www.openstreetmap.org/node/258174288"
-    },
-    {
       "id": "node/2714065444",
       "name": "Texaco",
       "brand": "Texaco",
@@ -52444,9 +52456,9 @@
       "brand": "Texaco",
       "brandWikidata": "Q775060",
       "country": "BE",
-      "latitude": 50.9090304,
-      "longitude": 3.4828144,
-      "address": "20 Stokstraat, 9770 Kruishoutem",
+      "latitude": 50.9083822,
+      "longitude": 3.4825563,
+      "address": "3A Industriezone",
       "fuelTypes": [
         "Super 95",
         "Super 98",
@@ -54743,23 +54755,6 @@
       "osmUrl": "https://www.openstreetmap.org/node/1301274651"
     },
     {
-      "id": "node/135511931",
-      "name": "Total",
-      "brand": "Total",
-      "country": "BE",
-      "latitude": 51.1474398,
-      "longitude": 4.8580758,
-      "fuelTypes": [],
-      "services": [
-        {
-          "id": "evCharging",
-          "label": "EV charging",
-          "source": "nearby"
-        }
-      ],
-      "osmUrl": "https://www.openstreetmap.org/node/135511931"
-    },
-    {
       "id": "node/1621296640",
       "name": "Total",
       "brand": "Total",
@@ -55083,17 +55078,6 @@
       ],
       "services": [],
       "osmUrl": "https://www.openstreetmap.org/node/2120758150"
-    },
-    {
-      "id": "node/2288029643",
-      "name": "Total",
-      "brand": "Total",
-      "country": "BE",
-      "latitude": 50.8645787,
-      "longitude": 4.8907117,
-      "fuelTypes": [],
-      "services": [],
-      "osmUrl": "https://www.openstreetmap.org/node/2288029643"
     },
     {
       "id": "node/2429902967",
@@ -55495,25 +55479,6 @@
       ],
       "website": "https://store.total.be/nl_BE/NB003058",
       "osmUrl": "https://www.openstreetmap.org/node/6866504610"
-    },
-    {
-      "id": "node/6927419113",
-      "name": "Total",
-      "brand": "Total",
-      "brandWikidata": "Q154037",
-      "country": "BE",
-      "latitude": 51.2404586,
-      "longitude": 3.3410254,
-      "address": "6 Vissersstraat, 8340 Damme",
-      "openingHours": "24/7",
-      "fuelTypes": [
-        "Super 95",
-        "Super 98",
-        "Diesel"
-      ],
-      "services": [],
-      "website": "https://store.total.be/nl_BE/NB003321",
-      "osmUrl": "https://www.openstreetmap.org/node/6927419113"
     },
     {
       "id": "node/6943574076",
@@ -57205,6 +57170,24 @@
       "osmUrl": "https://www.openstreetmap.org/node/13541527326"
     },
     {
+      "id": "node/135511931",
+      "name": "TotalEnergies",
+      "brand": "TotalEnergies",
+      "brandWikidata": "Q154037",
+      "country": "BE",
+      "latitude": 51.1474398,
+      "longitude": 4.8580758,
+      "fuelTypes": [],
+      "services": [
+        {
+          "id": "evCharging",
+          "label": "EV charging",
+          "source": "nearby"
+        }
+      ],
+      "osmUrl": "https://www.openstreetmap.org/node/135511931"
+    },
+    {
       "id": "node/1361318629",
       "name": "TotalEnergies",
       "brand": "TotalEnergies",
@@ -58285,6 +58268,18 @@
       ],
       "website": "http://store.totalenergies.be/nl_BE/NB005507",
       "osmUrl": "https://www.openstreetmap.org/node/212227382"
+    },
+    {
+      "id": "node/2288029643",
+      "name": "TotalEnergies",
+      "brand": "TotalEnergies",
+      "brandWikidata": "Q154037",
+      "country": "BE",
+      "latitude": 50.8645787,
+      "longitude": 4.8907117,
+      "fuelTypes": [],
+      "services": [],
+      "osmUrl": "https://www.openstreetmap.org/node/2288029643"
     },
     {
       "id": "node/2297646913",
@@ -60936,6 +60931,25 @@
       "osmUrl": "https://www.openstreetmap.org/node/6905084005"
     },
     {
+      "id": "node/6927419113",
+      "name": "TotalEnergies",
+      "brand": "TotalEnergies",
+      "brandWikidata": "Q154037",
+      "country": "BE",
+      "latitude": 51.2404586,
+      "longitude": 3.3410254,
+      "address": "6 Vissersstraat, 8340 Damme",
+      "openingHours": "24/7",
+      "fuelTypes": [
+        "Super 95",
+        "Super 98",
+        "Diesel"
+      ],
+      "services": [],
+      "website": "https://store.total.be/nl_BE/NB003321",
+      "osmUrl": "https://www.openstreetmap.org/node/6927419113"
+    },
+    {
       "id": "node/6937578220",
       "name": "TotalEnergies",
       "brand": "TotalEnergies",
@@ -61885,6 +61899,11 @@
         "Diesel"
       ],
       "services": [
+        {
+          "id": "air",
+          "label": "Air pump",
+          "source": "station"
+        },
         {
           "id": "shop",
           "label": "Shop",
